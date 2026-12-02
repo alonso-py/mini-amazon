@@ -51,7 +51,7 @@ El flujo de referencia será el pedido por transferencia de NOC-08. El caso de u
 
 ## Decisiones de arranque pendientes
 
-1. Definir el proveedor de despliegue y el almacenamiento de imágenes en producción en NOC-01. Queda pendiente verificar y documentar los comandos de arranque y pruebas del stack nuevo.
+1. Confirmar la [propuesta de despliegue y almacenamiento de imágenes](governance/architecture/deployment.md) para cerrar NOC-01. Los [comandos de arranque y pruebas](README.md#arranque-local-del-nuevo-stack) están en el README.
 2. Confirmar si hay una base de datos y un directorio de imágenes que deban trasladarse en NOC-03.
 3. Acordar cuándo se reserva o descuenta stock y qué significa una venta en los reportes para completar NOC-08 a NOC-10.
 

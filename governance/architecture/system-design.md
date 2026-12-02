@@ -33,4 +33,4 @@ El [pedido por transferencia](../../backlog.md#arquitectura-hexagonal-del-backen
 
 ## Decisiones pendientes
 
-Quedan por definir el proveedor de despliegue y el almacenamiento de imágenes en producción. Antes de completar NOC-01 se documentarán y verificarán los comandos de arranque y pruebas del stack nuevo.
+La [propuesta de despliegue y almacenamiento de imágenes](deployment.md) está pendiente de aprobación. Los [comandos de arranque y pruebas](../../README.md#arranque-local-del-nuevo-stack) cubren el entorno local.
