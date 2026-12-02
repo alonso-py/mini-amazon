@@ -24,7 +24,7 @@ React consume la API de FastAPI. El backend es una sola aplicación con arquitec
 | Adaptador HTTP | Validación de entrada y conexión con los casos de uso. | FastAPI y Pydantic |
 | Persistencia | Consultas, transacciones y esquema versionado. | PostgreSQL, SQLAlchemy y Alembic |
 | Pagos | Creación de la sesión de tarjeta y confirmación del resultado. | Stripe Checkout |
-| Imágenes | Guarda y recupera las imágenes del catálogo a través de un puerto. | Adaptador de directorio local en desarrollo |
+| Imágenes | Guarda y recupera las imágenes del catálogo a través de un puerto. | Directorio local en desarrollo y Cloudflare R2 en producción |
 | Entorno local | Levanta PostgreSQL para desarrollo y pruebas de integración. | Docker Compose |
 
 ## Flujo de referencia
@@ -33,4 +33,4 @@ El [pedido por transferencia](../../backlog.md#arquitectura-hexagonal-del-backen
 
 ## Decisiones pendientes
 
-La [propuesta de despliegue y almacenamiento de imágenes](deployment.md) está pendiente de aprobación. Los [comandos de arranque y pruebas](../../README.md#arranque-local-del-nuevo-stack) cubren el entorno local.
+Queda por confirmar el [proveedor de hosting](deployment.md#proveedor-de-hosting-pendiente). Los [comandos de arranque y pruebas](../../README.md#arranque-local-del-nuevo-stack) cubren el entorno local.

@@ -40,6 +40,7 @@ Todas las historias están pendientes. La prioridad y el orden son iniciales. `P
 | Pagos | Stripe Checkout para tarjeta y flujo de transferencia bancaria |
 | Entorno local | Docker Compose para levantar PostgreSQL |
 | Imágenes en desarrollo | Directorio local mediante un adaptador de almacenamiento |
+| Imágenes en producción | Cloudflare R2 mediante un adaptador compatible con S3 |
 
 ## Arquitectura hexagonal del backend
 
@@ -51,7 +52,7 @@ El flujo de referencia será el pedido por transferencia de NOC-08. El caso de u
 
 ## Decisiones de arranque pendientes
 
-1. Confirmar la [propuesta de despliegue y almacenamiento de imágenes](governance/architecture/deployment.md) para cerrar NOC-01. Los [comandos de arranque y pruebas](README.md#arranque-local-del-nuevo-stack) están en el README.
+1. Confirmar el [proveedor de hosting](governance/architecture/deployment.md#proveedor-de-hosting-pendiente) para cerrar NOC-01. Los [comandos de arranque y pruebas](README.md#arranque-local-del-nuevo-stack) están en el README.
 2. Confirmar si hay una base de datos y un directorio de imágenes que deban trasladarse en NOC-03.
 3. Acordar cuándo se reserva o descuenta stock y qué significa una venta en los reportes para completar NOC-08 a NOC-10.
 
