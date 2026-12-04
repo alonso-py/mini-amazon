@@ -1,0 +1,506 @@
+{
+  "schema_version": "1.0",
+  "raise_cli_version": "3.1.8",
+  "distributed_at": "2026-12-02T21:23:37.109494Z",
+  "skill_set": null,
+  "skills": {
+    "rai-session-close": {
+      "sha256": "964323f0bd44cf53cb0de6ce5bd708e0c98b140626502f1db81edb4a995ddb2d",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.114452Z"
+    },
+    "rai-session-diary": {
+      "sha256": "ec615ccd65f7d7ccc29cf62715d0aa149cdc437331122e1357de712463a2283c",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.118163Z"
+    },
+    "rai-session-orchestrator": {
+      "sha256": "3ce91113fff99a6d50f43fea0df45d99e2590bc9359f0e498c0c97573b77fd6f",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.122251Z"
+    },
+    "rai-session-start": {
+      "sha256": "2bbd9c7a07df9cfc944aca905b840ff46c97f2b0b74ce08c9e610d5726d7327f",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.127187Z"
+    },
+    "rai-story-close": {
+      "sha256": "9fe41a847c7678868a90c181883e2705c020d2e92c41339358131b36fc1a1f0a",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.130816Z"
+    },
+    "rai-story-close-enterprise": {
+      "sha256": "a33f2aa8fbe1600e50948b23b1514b81440a6aabe3b186f165d7a10b1536c7c7",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.134921Z"
+    },
+    "rai-story-design": {
+      "sha256": "601bf838e502596bcb9b5ae7e61354d1aa1434c2308ccff265530e6315798233",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.144564Z"
+    },
+    "rai-story-implement": {
+      "sha256": "1c3390bf14698debcf3a45e7c367ee99150e32fe91f6061f06d3403595aedea0",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.150360Z"
+    },
+    "rai-story-plan": {
+      "sha256": "27e0410e5b447fe77235538fb357b08ed7a1abc85c0f5eab55c02edd90118e29",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.157093Z"
+    },
+    "rai-story-review": {
+      "sha256": "6657bd86d6bba1a8ade3f47ab7e8e666168c8429aff251ed2057e63ab77c5dfe",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.162191Z"
+    },
+    "rai-story-start": {
+      "sha256": "f332578971a45c58ac17f29b9d6cc5fd7c63af38c6210a51e6ae4e0f89d013d8",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.166156Z"
+    },
+    "rai-story-start-enterprise": {
+      "sha256": "c22ace03afc68072dd03141f976babe41d5ca1d5c55bf61c18c35e03d257e8c1",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.172901Z"
+    },
+    "rai-epic-close": {
+      "sha256": "a3ff493a0e9337ff0cc106ca5547ec31b9342ce46166cded8d8a34847af879c9",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.176539Z"
+    },
+    "rai-epic-close-enterprise": {
+      "sha256": "434bcca3dd740eee45a0069173a0b4e9f71599023c3dede027fcbd4d6a22747d",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.183252Z"
+    },
+    "rai-epic-design": {
+      "sha256": "b470bcc00f9ae5a3648981c24425da2a0a4383c0ca010d6bd3ce71fec5e46710",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.187965Z"
+    },
+    "rai-epic-design-enterprise": {
+      "sha256": "f3c84fb3c75ae2ef62aefe1f81f0b66f75a94a0abe7e56a42347108bbbdc325b",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.196344Z"
+    },
+    "rai-epic-docs": {
+      "sha256": "3bb37c28cc3b85d8513304b14132164d5bb066dc8ec4be9f9e9182197f0e2901",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.200740Z"
+    },
+    "rai-epic-journal": {
+      "sha256": "4098ded6bb31cfab17bd1965e2ba91369f5d8e66a948f21f86faaccb0b13d1d6",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.204521Z"
+    },
+    "rai-epic-plan": {
+      "sha256": "184d03ddd8fd31a3ece0e18aec7c3e8391d970244909cd22635a615790da9004",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.214330Z"
+    },
+    "rai-epic-predesign-evidence": {
+      "sha256": "b5a7c546b333d6482b7c95e7e130eb6e08277a811e84ae0bc7f25299ea67b459",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.218468Z"
+    },
+    "rai-epic-start": {
+      "sha256": "0496ca661a2a6bd0e840439f55a61c3b6dfe17d821ef3f4ac45eee03ec474155",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.222702Z"
+    },
+    "rai-epic-start-enterprise": {
+      "sha256": "4db57e508cd1740455e0d1cdffbfb84cff1b88b66d40ba77cf4ef2ef7e8485f8",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.229753Z"
+    },
+    "rai-epic-ux-design": {
+      "sha256": "be8ad9c687ab758037bbd4164e53f7736fc0c53e00ebdc8fab0b1b6b6813a1a3",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.235399Z"
+    },
+    "rai-bugfix-analyse": {
+      "sha256": "31cc35bfb66a03cd3da15346107824e47dcae0c451adecb6ae68dacaac99424f",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.239304Z"
+    },
+    "rai-bugfix-close": {
+      "sha256": "fc5c993525cd3e05e17b546b690632291c36810cd5a0d2cfdf7b6d728974faab",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.242354Z"
+    },
+    "rai-bugfix-close-enterprise": {
+      "sha256": "7fed154ef329a9b8d66cc47520d374eb3156e6d3afc2ce9cbd8c4885b7af85ef",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.246242Z"
+    },
+    "rai-bugfix-close-lean": {
+      "sha256": "2ee445fb6da07c43b789001e11890ab1cf21e50bdf5d68e146289ef23aeddb8a",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.250261Z"
+    },
+    "rai-bugfix-fix": {
+      "sha256": "35ace432ebcd0ab6a3da948112ff1fe94d654c936b93f99accdb2349df9d1179",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.254350Z"
+    },
+    "rai-bugfix-fix-enterprise": {
+      "sha256": "16392c8bbe7a1dc71ece03cee406bee19203e48ab6635f7e87dbfd1b160b4aa8",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.257636Z"
+    },
+    "rai-bugfix-fix-lean": {
+      "sha256": "87169d1c4b545cc1e0b0da8c49cca905d02fe6407c6ed71fb8324b782da63bbf",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.261341Z"
+    },
+    "rai-bugfix-pir": {
+      "sha256": "58e0d3e4b6409b64ea3cad36f29f7baebc82f98e14eecee2359baae6bffdfb89",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.267088Z"
+    },
+    "rai-bugfix-plan": {
+      "sha256": "31c2bc15d440925048cb9cc80bb4684ecc91bb90288111bede90898a7b06896f",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.270897Z"
+    },
+    "rai-bugfix-review": {
+      "sha256": "49017bd3c4bf5242fb0ff2993ec77d98c8daa9b92849397024f6de438971578a",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.274334Z"
+    },
+    "rai-bugfix-start": {
+      "sha256": "852b8730db2a0bbb0f74be772b217d8f05a514ce9f5bf43d58ea2412b0910ff8",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.278785Z"
+    },
+    "rai-bugfix-start-enterprise": {
+      "sha256": "2df01b1d5a47ea884311a84c28a5354c386e272d4df29d162b037018b9e7ab38",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.283916Z"
+    },
+    "rai-bugfix-start-lean": {
+      "sha256": "1252a233790fa8bea401f7629f0ab3625be3255ff8b3b57618e1e7999bb11fde",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.288929Z"
+    },
+    "rai-bugfix-triage": {
+      "sha256": "854fd47cf035c1f57588236b44d45ee8e6327e57b0f3f32cc7ceea672e432d0d",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.292387Z"
+    },
+    "rai-discover": {
+      "sha256": "f5f3355265a5ab1fe39107c86b8c85f33a4e6d08c7d9f0c3a0f84e03a5bc1dc6",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.297190Z"
+    },
+    "rai-project-create": {
+      "sha256": "95677b6381e04e3c97f7ca6d754a9dd552b148cc35cfb8c570b53f5246dc93bf",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.300225Z"
+    },
+    "rai-project-onboard": {
+      "sha256": "951a589562a35ccbd500faeb340c945ca71d71cac723aa37c740095f9789037d",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.303712Z"
+    },
+    "rai-welcome": {
+      "sha256": "724297d0f55f72865dd49fb0261a6ff7ce252624dba2c2dc112e744de7ff314d",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.306813Z"
+    },
+    "rai-docs-update": {
+      "sha256": "0119036de1963b0c78e6193558cc3b1615e293a25e4008fb5191f90ef98bdd74",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.310754Z"
+    },
+    "rai-skill-create": {
+      "sha256": "4467049d70dfbbce2f70656443b44bd17a01353aab5fce866183ca2e59e0978e",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.313947Z"
+    },
+    "rai-skillset-manage": {
+      "sha256": "e19428a163cf5a78ad8a57a382ff85062c52f94c0c1998bd955e601f25393bdd",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.317201Z"
+    },
+    "rai-mcp-add": {
+      "sha256": "5da89d2b05714eb92f68b5564b56f58fd57dc99a319c098912d4ed75c3da35e1",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.320564Z"
+    },
+    "rai-mcp-remove": {
+      "sha256": "2b796fea561935315e94a95c2d2906288d6183f9352f0d9ba0914b9531faf626",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.323975Z"
+    },
+    "rai-mcp-status": {
+      "sha256": "fec37a1929fa0c394719437c288a8f36c63be25b2e4ac87600f0f201e76ebdca",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.328744Z"
+    },
+    "rai-worktree-close": {
+      "sha256": "850876f96efe7c5f5f0906a332a4013326c43b70a112ff55553c87afe1dceba0",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.332590Z"
+    },
+    "rai-worktree-open": {
+      "sha256": "c0ea5343f0247fcf4eefa7323502dcf533917d022131e999a142a168fdbf60c0",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.336541Z"
+    },
+    "rai-adversarial-review": {
+      "sha256": "74ef9260435271c9a25cc66bfe5da8254a8617ee5f5e82290d6bf23d96e50a7d",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.339968Z"
+    },
+    "rai-architecture-review": {
+      "sha256": "f82b9ea3fdaa1ec344dc096bc4ff7d38d3030e898ee4e24bcf5d75bd522ea593",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.343593Z"
+    },
+    "rai-backlog-setup": {
+      "sha256": "5ecc1b3c7dcf004d5563806006ff277f3c778733bb1a936782801fad2c66eb2b",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.347478Z"
+    },
+    "rai-bug-file": {
+      "sha256": "1a4e6b21f734be84dc9aaf003234c7684a0cbadda366e09b5ea13b4b53ce0757",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.351400Z"
+    },
+    "rai-cartridge-agent": {
+      "sha256": "0401f3232b25d698812856729fa52357ec7ec860a18085373eff388c4f2ceee3",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.355906Z"
+    },
+    "rai-corpus-curate": {
+      "sha256": "88086dd0248d704f23321333587da2d05882bdf71ef1940a5bfe5e9e8beac1c1",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.360109Z"
+    },
+    "rai-debug": {
+      "sha256": "d2029656eb49a23f2d702da911ee06f022bbe72e37801c69908fb8d9040a4ec7",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.363630Z"
+    },
+    "rai-docs-setup": {
+      "sha256": "cc931729ac45c78995e30b4dcaa2ee2fba5a653840da2de0c3a7c48486456b28",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.366834Z"
+    },
+    "rai-docs-setup-advanced": {
+      "sha256": "889c7f0b9751fc4b46ff18ebb7d4429df6cc7452058256390092955747541e83",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.370315Z"
+    },
+    "rai-doctor": {
+      "sha256": "1ce01ed6d61913adc09c65bf9c87eb0d5d0a6bd2e5ee3e7feb8bb561484b2033",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.375617Z"
+    },
+    "rai-forward-merge": {
+      "sha256": "3f29a0844b9dc2010eb016d85e821a0a9489546691c1b6540b6487dde7b500aa",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.381141Z"
+    },
+    "rai-initiative-delivering": {
+      "sha256": "bad5150e8582ac5aab5aec00eae15099706a43aa9fe3244f95e4fcf43834089a",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.384699Z"
+    },
+    "rai-initiative-shaped": {
+      "sha256": "ea72c77ee01dbf1aff084a0a022e4c9a1a3542c04929856ef1e0a138e985d5a5",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.390653Z"
+    },
+    "rai-kc-build": {
+      "sha256": "83d5acbbf8ea37d81165702e607ee1e880fcd47ada205158b6e10d450a722eb0",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.394921Z"
+    },
+    "rai-mr-create": {
+      "sha256": "6c4908af9fb957fedb36886389be8f981773159013cc2f1cf461d7b5eb9f5de8",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.399204Z"
+    },
+    "rai-mr-merge": {
+      "sha256": "51f656faf3573c652c98dcc063bad4955b839763050d59397983ce0c83fb9f77",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.403838Z"
+    },
+    "rai-onboard-repo": {
+      "sha256": "ef400f9f317b84121a980c848d9c8f10da61b2b5506c01d88aac6b72cdc38161",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.408107Z"
+    },
+    "rai-pipeline-run": {
+      "sha256": "2b58f74a9c12e163cfd3496ed9539185fa65f352bf50d5a1aac01ea985feaf17",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.411070Z"
+    },
+    "rai-pipeline-setup": {
+      "sha256": "0c229027b617d16f0f6dc962cb6020864738f637cb5e3082a49091d2bd60d709",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.418346Z"
+    },
+    "rai-problem-shape": {
+      "sha256": "4ded593f3da16fae7f0b2d665c6c4ea45e008a8bed1c86e82bda4a14ad2b5878",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.422092Z"
+    },
+    "rai-project-upgrade": {
+      "sha256": "bdf9bb7f96f3aee5e5c4252dc653254116efa37c162b21870d5d41bc4c7b5cea",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.425925Z"
+    },
+    "rai-quality-review": {
+      "sha256": "0a0e981b93d571c027a92b727dc24cd9fac69517507b052688d85e92d9e8c26e",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.429765Z"
+    },
+    "rai-research": {
+      "sha256": "98c416836a43d4f193e0166dfa99d00c2f5acb258e257ee45a28d4c4012939ca",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.436346Z"
+    },
+    "rai-research-critic": {
+      "sha256": "79a192cea150036455c92460365a609761c138ff1c8967370075570d3ceab258",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.439676Z"
+    },
+    "rai-research-evidence": {
+      "sha256": "6252f8d2fc6f7d22013806e4a49da51986a18e6381b37e6f12df31500a5016e2",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.443035Z"
+    },
+    "rai-research-frame": {
+      "sha256": "10ea51d5a716595fa9f26f74957bc5f5dde8a6527d676b3399936b06a463be3c",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.445566Z"
+    },
+    "rai-research-run": {
+      "sha256": "ee815daebd60be4cce7a076ca46a90eeba222ccf16392cf0692965ee11bc38d5",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.448473Z"
+    },
+    "rai-research-scope": {
+      "sha256": "ea7e672419be08ccb4f92c1cca35c7a90a75dbe094bc2b826e03d2d424c847e0",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.452924Z"
+    },
+    "rai-research-search": {
+      "sha256": "0889530ea063df9c13ed1294bc124e6c56e90e417ebd7a13e78984786e267532",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.456762Z"
+    },
+    "rai-research-synthesize": {
+      "sha256": "a2323e06f73c6b052914133743872c4757022dce6acc906163e94086fd22a9dc",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.459257Z"
+    },
+    "rai-research-verify": {
+      "sha256": "c4c8ad9be7521787f5e09c0351216e96a36ba9e837acbee99314383177d6683b",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.462156Z"
+    },
+    "rai-spike-close": {
+      "sha256": "e1f8b9d72bfc266e7a2061d0229e8d874302a93f1c857fb310178f132e6b873d",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.466601Z"
+    },
+    "rai-spike-journal": {
+      "sha256": "09395c994aa6d9f2c7afde4821051b7006a56886a405f33535793516f8a2a74c",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.471013Z"
+    },
+    "rai-spike-start": {
+      "sha256": "c1cd826c537e009cc500c1e8e97625bfd7c7d54df49323d926df229bc9a9fd6f",
+      "version": "3.1.8",
+      "origin": "framework",
+      "distributed_at": "2026-12-02T21:23:37.474786Z"
+    }
+  }
+}

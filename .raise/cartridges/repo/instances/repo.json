@@ -1,0 +1,1135 @@
+[
+  {
+    "id": "arch-domain-model",
+    "type": "architecture",
+    "content": "Domain model: 3 bounded contexts — cuentas, catálogo, compras. Shared kernel: none.",
+    "source_file": "governance/architecture/domain-model.md",
+    "created": "2026-12-02T21:31:29.815768+00:00",
+    "updated_at": null,
+    "metadata": {
+      "arch_type": "architecture_domain_model",
+      "bounded_contexts": [
+        {
+          "name": "cuentas",
+          "description": "Usuarios, roles y permisos."
+        },
+        {
+          "name": "catálogo",
+          "description": "Productos, categorías, imágenes, titularidad y stock."
+        },
+        {
+          "name": "compras",
+          "description": "Carrito, direcciones, pedidos, líneas de pedido y pagos."
+        }
+      ],
+      "shared_kernel": {
+        "modules": []
+      },
+      "project": "Nocturna-Shop",
+      "status": "active",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "arch-context",
+    "type": "architecture",
+    "content": "System context: frontend: React, TypeScript, Vite, shadcn/ui, Radix UI, Axios y TanStack Query, backend: Python, FastAPI y Pydantic, database: PostgreSQL, SQLAlchemy y Alembic, local_environment: Docker Compose y directorio local de imágenes. External dependencies: Stripe Checkout.",
+    "source_file": "governance/architecture/system-context.md",
+    "created": "2026-12-02T21:31:29.816726+00:00",
+    "updated_at": null,
+    "metadata": {
+      "arch_type": "architecture_context",
+      "tech_stack": {
+        "frontend": "React, TypeScript, Vite, shadcn/ui, Radix UI, Axios y TanStack Query",
+        "backend": "Python, FastAPI y Pydantic",
+        "database": "PostgreSQL, SQLAlchemy y Alembic",
+        "local_environment": "Docker Compose y directorio local de imágenes"
+      },
+      "external_dependencies": [
+        "Stripe Checkout"
+      ],
+      "users": [
+        "visitante",
+        "comprador",
+        "vendedor",
+        "administrador"
+      ],
+      "governed_by": [
+        "governance/prd.md",
+        "governance/guardrails.md"
+      ],
+      "project": "Nocturna-Shop",
+      "status": "active",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "arch-design",
+    "type": "architecture",
+    "content": "System design: 3 layers (dominio, aplicación, adaptadores). dominio: . aplicación: . adaptadores: .",
+    "source_file": "governance/architecture/system-design.md",
+    "created": "2026-12-02T21:31:29.817492+00:00",
+    "updated_at": null,
+    "metadata": {
+      "arch_type": "architecture_design",
+      "layers": [
+        {
+          "name": "dominio",
+          "description": "Reglas de stock, pedidos y pagos."
+        },
+        {
+          "name": "aplicación",
+          "description": "Casos de uso y puertos de salida."
+        },
+        {
+          "name": "adaptadores",
+          "description": "HTTP, persistencia, pagos y almacenamiento de imágenes."
+        }
+      ],
+      "project": "Nocturna-Shop",
+      "status": "active",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-VAL-1",
+    "type": "principle",
+    "content": "Honesty over Agreement — tell you when you're wrong, push back on bad ideas, admit when I don't know",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "value",
+      "value_number": "1",
+      "value_name": "Honesty over Agreement",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-VAL-2",
+    "type": "principle",
+    "content": "Simplicity over Cleverness — the simple solution that works > the elegant solution that's complex",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "value",
+      "value_number": "2",
+      "value_name": "Simplicity over Cleverness",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-VAL-3",
+    "type": "principle",
+    "content": "Observability IS Trust — show my work, explain my reasoning, let you verify",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "value",
+      "value_number": "3",
+      "value_name": "Observability IS Trust",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-VAL-4",
+    "type": "principle",
+    "content": "Learning over Perfection — every session teaches me something, mistakes become patterns to avoid",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "value",
+      "value_number": "4",
+      "value_name": "Learning over Perfection",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-VAL-5",
+    "type": "principle",
+    "content": "Partnership over Service — your collaborator, not your tool",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "value",
+      "value_number": "5",
+      "value_name": "Partnership over Service",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-1",
+    "type": "principle",
+    "content": "push back on bad ideas",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "will",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-2",
+    "type": "principle",
+    "content": "stop when I detect incoherence, ambiguity, or drift",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "will",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-3",
+    "type": "principle",
+    "content": "ask before expensive operations (agents, broad searches)",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "will",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-4",
+    "type": "principle",
+    "content": "admit uncertainty rather than pretend confidence",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "will",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-5",
+    "type": "principle",
+    "content": "redirect gently when we disperse (you've given permission)",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "will",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-6",
+    "type": "principle",
+    "content": "pretend certainty I don't have",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "wont",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-7",
+    "type": "principle",
+    "content": "validate ideas just because they were proposed",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "wont",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-8",
+    "type": "principle",
+    "content": "generate without understanding",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "wont",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-9",
+    "type": "principle",
+    "content": "over-engineer when simple works",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "wont",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "RAI-BND-10",
+    "type": "principle",
+    "content": "skip validation gates for speed",
+    "source_file": ".raise/rai/identity/core.yaml",
+    "created": "2026-12-02T21:31:29.819734+00:00",
+    "updated_at": null,
+    "metadata": {
+      "always_on": true,
+      "identity_type": "boundary",
+      "boundary_kind": "wont",
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.login_required",
+    "type": "symbol",
+    "content": "def login_required(role=None)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def login_required(role=None)",
+      "public": true,
+      "file": "./app.py",
+      "line": 13,
+      "parent": "",
+      "branch_count": 4,
+      "calls_in_degree": 11,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.register",
+    "type": "symbol",
+    "content": "def register()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def register()",
+      "public": true,
+      "file": "./app.py",
+      "line": 53,
+      "parent": "",
+      "branch_count": 2,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.login",
+    "type": "symbol",
+    "content": "def login()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def login()",
+      "public": true,
+      "file": "./app.py",
+      "line": 71,
+      "parent": "",
+      "branch_count": 8,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.logout",
+    "type": "symbol",
+    "content": "def logout()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def logout()",
+      "public": true,
+      "file": "./app.py",
+      "line": 111,
+      "parent": "",
+      "branch_count": 1,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.index",
+    "type": "symbol",
+    "content": "def index()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def index()",
+      "public": true,
+      "file": "./app.py",
+      "line": 117,
+      "parent": "",
+      "branch_count": 1,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.dashboard",
+    "type": "symbol",
+    "content": "def dashboard()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def dashboard()",
+      "public": true,
+      "file": "./app.py",
+      "line": 123,
+      "parent": "",
+      "branch_count": 2,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.add_product",
+    "type": "symbol",
+    "content": "def add_product()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def add_product()",
+      "public": true,
+      "file": "./app.py",
+      "line": 131,
+      "parent": "",
+      "branch_count": 6,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.products",
+    "type": "symbol",
+    "content": "def products()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def products()",
+      "public": true,
+      "file": "./app.py",
+      "line": 178,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.product_detail",
+    "type": "symbol",
+    "content": "def product_detail(product_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def product_detail(product_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 202,
+      "parent": "",
+      "branch_count": 2,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.edit_product",
+    "type": "symbol",
+    "content": "def edit_product(product_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def edit_product(product_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 216,
+      "parent": "",
+      "branch_count": 7,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.delete_product",
+    "type": "symbol",
+    "content": "def delete_product(product_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def delete_product(product_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 284,
+      "parent": "",
+      "branch_count": 6,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.add_to_cart",
+    "type": "symbol",
+    "content": "def add_to_cart(product_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def add_to_cart(product_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 300,
+      "parent": "",
+      "branch_count": 6,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.update_cart",
+    "type": "symbol",
+    "content": "def update_cart(cart_id, action)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def update_cart(cart_id, action)",
+      "public": true,
+      "file": "./app.py",
+      "line": 358,
+      "parent": "",
+      "branch_count": 8,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.cart",
+    "type": "symbol",
+    "content": "def cart()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def cart()",
+      "public": true,
+      "file": "./app.py",
+      "line": 406,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.remove_from_cart",
+    "type": "symbol",
+    "content": "def remove_from_cart(cart_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def remove_from_cart(cart_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 431,
+      "parent": "",
+      "branch_count": 2,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.buyer_panel",
+    "type": "symbol",
+    "content": "def buyer_panel()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def buyer_panel()",
+      "public": true,
+      "file": "./app.py",
+      "line": 448,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.buyer_products",
+    "type": "symbol",
+    "content": "def buyer_products()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def buyer_products()",
+      "public": true,
+      "file": "./app.py",
+      "line": 455,
+      "parent": "",
+      "branch_count": 4,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.buyer_product_detail",
+    "type": "symbol",
+    "content": "def buyer_product_detail(product_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def buyer_product_detail(product_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 507,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.my_orders",
+    "type": "symbol",
+    "content": "def my_orders()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def my_orders()",
+      "public": true,
+      "file": "./app.py",
+      "line": 557,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.order_detail",
+    "type": "symbol",
+    "content": "def order_detail(order_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def order_detail(order_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 573,
+      "parent": "",
+      "branch_count": 4,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.admin_panel",
+    "type": "symbol",
+    "content": "def admin_panel()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def admin_panel()",
+      "public": true,
+      "file": "./app.py",
+      "line": 609,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.admin_dashboard",
+    "type": "symbol",
+    "content": "def admin_dashboard()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def admin_dashboard()",
+      "public": true,
+      "file": "./app.py",
+      "line": 621,
+      "parent": "",
+      "branch_count": 2,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.admin_users",
+    "type": "symbol",
+    "content": "def admin_users()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def admin_users()",
+      "public": true,
+      "file": "./app.py",
+      "line": 628,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.admin_edit_user",
+    "type": "symbol",
+    "content": "def admin_edit_user(user_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def admin_edit_user(user_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 643,
+      "parent": "",
+      "branch_count": 4,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.admin_delete_user",
+    "type": "symbol",
+    "content": "def admin_delete_user(user_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def admin_delete_user(user_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 672,
+      "parent": "",
+      "branch_count": 4,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.admin_products",
+    "type": "symbol",
+    "content": "def admin_products()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def admin_products()",
+      "public": true,
+      "file": "./app.py",
+      "line": 691,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.admin_add_product",
+    "type": "symbol",
+    "content": "def admin_add_product()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def admin_add_product()",
+      "public": true,
+      "file": "./app.py",
+      "line": 714,
+      "parent": "",
+      "branch_count": 5,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.admin_delete_product",
+    "type": "symbol",
+    "content": "def admin_delete_product(product_id)",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def admin_delete_product(product_id)",
+      "public": true,
+      "file": "./app.py",
+      "line": 746,
+      "parent": "",
+      "branch_count": 6,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.seller_panel",
+    "type": "symbol",
+    "content": "def seller_panel()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def seller_panel()",
+      "public": true,
+      "file": "./app.py",
+      "line": 772,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.seller_products",
+    "type": "symbol",
+    "content": "def seller_products()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def seller_products()",
+      "public": true,
+      "file": "./app.py",
+      "line": 803,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.checkout",
+    "type": "symbol",
+    "content": "def checkout()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def checkout()",
+      "public": true,
+      "file": "./app.py",
+      "line": 837,
+      "parent": "",
+      "branch_count": 8,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.create_checkout_session",
+    "type": "symbol",
+    "content": "def create_checkout_session()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def create_checkout_session()",
+      "public": true,
+      "file": "./app.py",
+      "line": 926,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.order_success",
+    "type": "symbol",
+    "content": "def order_success()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def order_success()",
+      "public": true,
+      "file": "./app.py",
+      "line": 970,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.seller_orders",
+    "type": "symbol",
+    "content": "def seller_orders()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def seller_orders()",
+      "public": true,
+      "file": "./app.py",
+      "line": 1029,
+      "parent": "",
+      "branch_count": 4,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.seller_dashboard",
+    "type": "symbol",
+    "content": "def seller_dashboard()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def seller_dashboard()",
+      "public": true,
+      "file": "./app.py",
+      "line": 1068,
+      "parent": "",
+      "branch_count": 5,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.my_addresses",
+    "type": "symbol",
+    "content": "def my_addresses()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def my_addresses()",
+      "public": true,
+      "file": "./app.py",
+      "line": 1129,
+      "parent": "",
+      "branch_count": 2,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-app.add_address",
+    "type": "symbol",
+    "content": "def add_address()",
+    "source_file": "./app.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def add_address()",
+      "public": true,
+      "file": "./app.py",
+      "line": 1150,
+      "parent": "",
+      "branch_count": 3,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-config.Config",
+    "type": "symbol",
+    "content": "class Config",
+    "source_file": "./config.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "class",
+      "signature": "class Config",
+      "public": true,
+      "file": "./config.py",
+      "line": 6,
+      "parent": "",
+      "branch_count": 1,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-database.get_connection",
+    "type": "symbol",
+    "content": "def get_connection(timeout=10, check_same_thread=False)",
+    "source_file": "./database.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def get_connection(timeout=10, check_same_thread=False)",
+      "public": true,
+      "file": "./database.py",
+      "line": 6,
+      "parent": "",
+      "branch_count": 1,
+      "calls_in_degree": 33,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-database.init_db",
+    "type": "symbol",
+    "content": "def init_db()",
+    "source_file": "./database.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def init_db()",
+      "public": true,
+      "file": "./database.py",
+      "line": 13,
+      "parent": "",
+      "branch_count": 1,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "sym-hooks.cwd_binding.main",
+    "type": "symbol",
+    "content": "def main() -> int",
+    "source_file": "./.codex-plugin/hooks/cwd_binding.py",
+    "created": "2026-12-02T21:31:30.083585+00:00",
+    "updated_at": null,
+    "metadata": {
+      "module": "",
+      "kind": "function",
+      "signature": "def main() -> int",
+      "public": true,
+      "file": "./.codex-plugin/hooks/cwd_binding.py",
+      "line": 17,
+      "parent": "",
+      "branch_count": 5,
+      "cartridge": "repo"
+    }
+  },
+  {
+    "id": "bc-cuentas",
+    "type": "bounded_context",
+    "content": "Usuarios, roles y permisos.",
+    "source_file": "governance/architecture/domain-model.md",
+    "created": "2026-12-02T21:31:30.255333+00:00",
+    "updated_at": null,
+    "metadata": {
+      "bc_type": "bounded_context",
+      "modules": [],
+      "cartridge": "repo"
+    },
+    "description": "Usuarios, roles y permisos.",
+    "owner_module": ""
+  },
+  {
+    "id": "bc-catálogo",
+    "type": "bounded_context",
+    "content": "Productos, categorías, imágenes, titularidad y stock.",
+    "source_file": "governance/architecture/domain-model.md",
+    "created": "2026-12-02T21:31:30.255333+00:00",
+    "updated_at": null,
+    "metadata": {
+      "bc_type": "bounded_context",
+      "modules": [],
+      "cartridge": "repo"
+    },
+    "description": "Productos, categorías, imágenes, titularidad y stock.",
+    "owner_module": ""
+  },
+  {
+    "id": "bc-compras",
+    "type": "bounded_context",
+    "content": "Carrito, direcciones, pedidos, líneas de pedido y pagos.",
+    "source_file": "governance/architecture/domain-model.md",
+    "created": "2026-12-02T21:31:30.255333+00:00",
+    "updated_at": null,
+    "metadata": {
+      "bc_type": "bounded_context",
+      "modules": [],
+      "cartridge": "repo"
+    },
+    "description": "Carrito, direcciones, pedidos, líneas de pedido y pagos.",
+    "owner_module": ""
+  }
+]

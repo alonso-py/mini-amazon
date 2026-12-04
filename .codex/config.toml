@@ -1,0 +1,6 @@
+[mcp_servers.rai-workspace]
+command = "C:\\Users\\df07j\\AppData\\Local\\Programs\\rai\\rai-mcp-pipeline\\rai-mcp-pipeline.EXE"
+args = ["--project", "C:\\Users\\df07j\\Downloads\\mini_amazon_2.0\\Nocturna-shop"]
+env = { RAISE_PROJECT_ROOT = "C:\\Users\\df07j\\Downloads\\mini_amazon_2.0\\Nocturna-shop" }
+timeout = 60
+enabled_tools = ["pipeline_list", "pipeline_start", "pipeline_advance", "pipeline_pause", "pipeline_cancel", "pipeline_restore", "pipeline_status", "pipeline_runs", "pipeline_decision", "raise_gate_check", "raise_signal_emit", "raise_task_complete", "raise_session_open", "raise_session_close_full", "raise_session_context", "raise_session_history", "raise_session_topic", "raise_session_bind", "raise_ledger_add", "raise_story_open", "raise_story_close_full", "raise_epic_story_create", "raise_backlog_context", "raise_backlog_create", "raise_backlog_transition", "raise_backlog_update", "raise_artifact_emit", "raise_artifact_query", "raise_docs_get", "raise_docs_search", "raise_docs_write", "raise_graph_context", "raise_graph_query", "raise_pattern_add", "raise_pattern_query", "raise_pattern_reinforce"]

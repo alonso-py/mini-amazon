@@ -1,0 +1,23 @@
+version: '1.0'
+project:
+  name: Nocturna-Shop
+  project_type: brownfield
+  language: python
+  test_command: uv run pytest --tb=short
+  lint_command: uv run ruff check
+  type_check_command: uv run pyright
+  format_command: uv run ruff format --check
+  code_file_count: 11
+  detected_at: '2026-12-02T21:23:36.791275Z'
+branches:
+  development: develop
+  main: main
+  release_lines: []
+ide:
+  type: codex
+agents:
+  types:
+  - codex
+mcp:
+  enabled: false
+protocol_compliance: []
