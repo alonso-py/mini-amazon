@@ -9,6 +9,7 @@ tech_stack:
   local_environment: Docker Compose y directorio local de imágenes
 external_dependencies:
   - Stripe Checkout
+  - Cloudflare R2 en producción
 users:
   - visitante
   - comprador
@@ -31,13 +32,15 @@ flowchart LR
     C[Comprador] --> N
     S[Vendedor] --> N
     A[Administrador] --> N
-    N -->|Crea sesión de pago| P[Stripe Checkout]
+    N -->|Crea o cierra sesiones y solicita reembolsos| P[Stripe Checkout]
     P -->|Notifica el resultado| N
+    N -->|Guarda imágenes| R[Cloudflare R2]
 ```
 
 ## Interfaces externas
 
 | Sistema | Dirección | Protocolo | Descripción |
 | --- | --- | --- | --- |
-| Stripe Checkout | Salida | HTTPS | El servidor inicia el pago con tarjeta en MXN. |
+| Stripe Checkout | Salida | HTTPS | El servidor inicia el pago con tarjeta en MXN, cierra sesiones abiertas y solicita devoluciones si corresponde. |
 | Stripe | Entrada | HTTPS | El servidor recibe y verifica las notificaciones antes de confirmar el pago. |
+| Cloudflare R2 | Salida | HTTPS | El adaptador guarda imágenes de catálogo en producción. La base conserva la clave del objeto. |

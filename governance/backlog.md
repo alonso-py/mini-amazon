@@ -4,7 +4,7 @@
 
 | ID | Epic | Status | Scope | Priority |
 | --- | --- | --- | --- | --- |
-| E1 | Migración y paridad funcional | En planificación | NOC-01 a NOC-12. Stack, arquitectura, datos, catálogo, cuentas, compra, paneles y puesta en marcha. | P0 |
-| E2 | Mejoras posteriores a la migración | Pendiente | NOC-13 y NOC-14. Conciliación de transferencias y seguimiento de envíos. | Por definir |
+| KAN-4 | Migración y paridad funcional | En planificación | Arquitectura y stack local, cuentas, catálogo, compra, paneles, datos y salida. | P0 |
+| — | Mejoras posteriores a la migración | Pendiente | Conciliación completa de transferencias y seguimiento de envíos. | Por definir |
 
-El [backlog de historias](../backlog.md) contiene el detalle, los criterios de aceptación y las dependencias. NOC-01 registra las decisiones de arquitectura y entorno.
+El backlog detalla KAN-5 a KAN-10, sus criterios de aceptación y los seis incrementos. [Backlog de migración](../backlog.md)

@@ -24,13 +24,15 @@ React consume la API de FastAPI. El backend es una sola aplicación con arquitec
 | Adaptador HTTP | Validación de entrada y conexión con los casos de uso. | FastAPI y Pydantic |
 | Persistencia | Consultas, transacciones y esquema versionado. | PostgreSQL, SQLAlchemy y Alembic |
 | Pagos | Creación de la sesión de tarjeta y confirmación del resultado. | Stripe Checkout |
-| Imágenes | Guarda y recupera las imágenes del catálogo a través de un puerto. | Adaptador de directorio local en desarrollo |
+| Imágenes | Guarda y recupera las imágenes del catálogo a través de un puerto. | Directorio local en desarrollo y Cloudflare R2 en producción |
 | Entorno local | Levanta PostgreSQL para desarrollo y pruebas de integración. | Docker Compose |
 
 ## Flujo de referencia
 
-El [pedido por transferencia](../../backlog.md#arquitectura-hexagonal-del-backend) se podrá probar con persistencia en memoria. La integración con PostgreSQL verificará que crear el pedido y aplicar sus cambios de stock y carrito sea una sola transacción.
+Una transacción crea el pedido multivendedor, reserva todas sus unidades y actualiza el carrito. Cuentas verifica la dirección guardada y Compras conserva una copia con sus líneas históricas. La reserva se libera al minuto 15 si sigue sin consumir. El backend cierra el intento abierto al minuto 10 y, para tarjeta, pide expirar la sesión de Stripe Checkout si continúa abierta.
+
+Cuando llega un pago verificado, una transacción confirma el pedido y descuenta stock una sola vez. Si la reserva venció, la transacción intenta obtener las unidades de todas sus líneas. Si no alcanza, registra la cancelación y una solicitud de reembolso total. La llamada a Stripe se hace fuera de la transacción y se repite de forma idempotente. Las pruebas cubren los casos de uso en memoria y la expiración, el stock concurrente, la confirmación repetida y el reembolso con PostgreSQL. [Backlog de migración](../../backlog.md)
 
 ## Decisiones pendientes
 
-Quedan por definir el proveedor de despliegue y el almacenamiento de imágenes en producción. Antes de completar NOC-01 se documentarán y verificarán los comandos de arranque y pruebas del stack nuevo.
+El arranque local del nuevo stack ya está verificado en la rama de conectividad. El trabajo inicial usa Docker Compose para PostgreSQL y Stripe CLI en modo de prueba. GitHub Actions con PostgreSQL temporal puede cubrir integración. Render y Railway quedan como alternativas para una demo remota. Se elegirá el proveedor de producción al preparar la salida. También queda por definir quién valida las transferencias.
