@@ -1,12 +1,14 @@
-from flask import Flask, render_template, request, redirect, session, url_for, flash
 import os
-from dotenv import load_dotenv
-from werkzeug.utils import secure_filename
-from flask_bcrypt import Bcrypt
-from database import get_connection, init_db
 import sqlite3
 from datetime import datetime
+
 import stripe
+from dotenv import load_dotenv
+from flask import Flask, flash, redirect, render_template, request, session, url_for
+from flask_bcrypt import Bcrypt
+from werkzeug.utils import secure_filename
+
+from database import get_connection, init_db
 
 # ==================== CONFIGURACIÓN DE ENTORNO ====================
 load_dotenv()   # ← Esto debe ir ANTES de leer las variables
@@ -895,7 +897,7 @@ def checkout():
             stock = int(result[0]) if result else 0
 
             if quantity > stock:
-                flash(f"No hay suficiente stock", "danger")
+                flash("No hay suficiente stock", "danger")
                 conn.rollback()
                 return redirect(url_for('cart'))
 

@@ -1,5 +1,7 @@
-from database import get_connection
 from flask_bcrypt import Bcrypt
+
+from database import get_connection
+
 bcrypt = Bcrypt()
 hashed = bcrypt.generate_password_hash('admin123').decode('utf-8')
 conn = get_connection()

@@ -57,7 +57,7 @@ El pedido por transferencia se prueba con persistencia en memoria y con PostgreS
 
 ## Decisiones de arranque pendientes
 
-1. Completar el primer flujo en local. El hosting se decidirá al preparar una demo o la salida.
+1. Completar el primer flujo en local. El README reúne los [comandos de arranque y pruebas](README.md#arranque-local-del-nuevo-stack). El [proveedor de hosting](governance/architecture/deployment.md#proveedor-de-hosting-pendiente) se decidirá al preparar una demo o la salida.
 2. Confirmar qué datos e imágenes se conservarán. La base histórica de referencia en `e09ca32` pasó integridad y contiene 12 pedidos.
 3. Acordar quién valida el depósito de transferencia y cómo se contabilizan las ventas pendientes y pagadas.
 

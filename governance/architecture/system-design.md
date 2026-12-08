@@ -35,4 +35,6 @@ Cuando llega un pago verificado, una transacción confirma el pedido y descuenta
 
 ## Decisiones pendientes
 
-El arranque local del nuevo stack ya está verificado en la rama de conectividad. El trabajo inicial usa Docker Compose para PostgreSQL y Stripe CLI en modo de prueba. GitHub Actions con PostgreSQL temporal puede cubrir integración. Render y Railway quedan como alternativas para una demo remota. Se elegirá el proveedor de producción al preparar la salida. También queda por definir quién valida las transferencias.
+El README reúne los [comandos de arranque y pruebas](../../README.md#arranque-local-del-nuevo-stack). El trabajo inicial usa Docker Compose para PostgreSQL y Stripe CLI en modo de prueba. GitHub Actions con PostgreSQL temporal puede cubrir integración.
+
+Render y Railway quedan como alternativas para una demo remota. Se elegirá el [proveedor de producción](deployment.md#proveedor-de-hosting-pendiente) al preparar la salida. También queda por definir quién valida las transferencias.
